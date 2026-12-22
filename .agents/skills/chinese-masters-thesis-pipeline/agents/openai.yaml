@@ -1,0 +1,6 @@
+interface:
+  display_name: "中文硕士论文四阶段写作"
+  short_description: "正文起草→中文润色→逻辑审查→术语规范"
+  default_prompt: "使用 $chinese-masters-thesis-pipeline，按四阶段流程撰写或修改我的中国硕士学位论文中文正文，保留全部真实数据、文献和学校规范。"
+policy:
+  allow_implicit_invocation: true
