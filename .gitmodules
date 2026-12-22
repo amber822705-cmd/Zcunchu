@@ -1,0 +1,12 @@
+[submodule "thesis-skills/upstream/chinese-thesis-writing-skills"]
+	path = thesis-skills/upstream/chinese-thesis-writing-skills
+	url = https://github.com/LiuZeyu1119/chinese-thesis-writing-skills.git
+[submodule "thesis-skills/upstream/graduate-thesis-polish-and-write-skill"]
+	path = thesis-skills/upstream/graduate-thesis-polish-and-write-skill
+	url = https://github.com/lmcggg/graduate-thesis-polish-and-write-skill.git
+[submodule "thesis-skills/upstream/codex-cn-paper-skills"]
+	path = thesis-skills/upstream/codex-cn-paper-skills
+	url = https://github.com/Findddx/codex-cn-paper-skills.git
+[submodule "thesis-skills/upstream/Academic_Paper_Skills_Kit_ZH_v1.0.1"]
+	path = thesis-skills/upstream/Academic_Paper_Skills_Kit_ZH_v1.0.1
+	url = https://github.com/Eso50131/Academic_Paper_Skills_Kit_ZH_v1.0.1.git
