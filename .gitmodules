@@ -10,3 +10,16 @@
 [submodule "thesis-skills/upstream/Academic_Paper_Skills_Kit_ZH_v1.0.1"]
 	path = thesis-skills/upstream/Academic_Paper_Skills_Kit_ZH_v1.0.1
 	url = https://github.com/Eso50131/Academic_Paper_Skills_Kit_ZH_v1.0.1.git
+
+[submodule "proposal-skills/upstream/research-skills"]
+	path = proposal-skills/upstream/research-skills
+	url = https://github.com/luwill/research-skills.git
+[submodule "proposal-skills/upstream/Chinese-Grant-Writer-Skills"]
+	path = proposal-skills/upstream/Chinese-Grant-Writer-Skills
+	url = https://github.com/HuiyuLi-2000/Chinese-Grant-Writer-Skills.git
+[submodule "proposal-skills/upstream/nsfc-agent-skills"]
+	path = proposal-skills/upstream/nsfc-agent-skills
+	url = https://github.com/njzjz/nsfc-agent-skills.git
+[submodule "proposal-skills/upstream/nsfc-grant-assistant-skill"]
+	path = proposal-skills/upstream/nsfc-grant-assistant-skill
+	url = https://github.com/caolonghao/nsfc-grant-assistant-skill.git
