@@ -1,43 +1,58 @@
-# 中文硕士论文写作 Skills（四项）
+# 中文硕士论文四阶段写作流程
 
-本目录为四款 GitHub Skill 的**固定版本源码引用**与**本地打包工具**。为保留原作者来源和避免把未明确授权的内容重新发布，本仓库以 Git submodule（Git 子模块）引用原仓库；**这里并没有预先上传四个 ZIP**。
+本目录包含四个原始 Skill 的**固定版本 Git 子模块**，以及整合它们的总控 Skill。由于原作者的许可情况各异，本仓库并不直接复制没有明确再分发授权的源码。
 
-| 独立 Skill | 原始仓库 | 仓库内子目录 | 用途 |
-|---|---|---|---|
-| `engineering-thesis-writing-zh` | [LiuZeyu1119/chinese-thesis-writing-skills](https://github.com/LiuZeyu1119/chinese-thesis-writing-skills) | `skills/engineering-thesis-writing-zh` | 硕士论文正文起草 |
-| `thesis-polish` | [lmcggg/graduate-thesis-polish-and-write-skill](https://github.com/lmcggg/graduate-thesis-polish-and-write-skill) | `thesis-polish` | 中文语言润色 |
-| `chinese-academic-writing-cn` | [Findddx/codex-cn-paper-skills](https://github.com/Findddx/codex-cn-paper-skills) | `chinese-academic-writing-cn` | 学术论证与引用检查 |
-| `academic-paper-writing-zh` | [Eso50131/Academic_Paper_Skills_Kit_ZH_v1.0.1](https://github.com/Eso50131/Academic_Paper_Skills_Kit_ZH_v1.0.1) | `skills/academic-paper-writing-zh` | 简体中文科技论文写作 |
+## 固定写作顺序
 
-## 下载全部四项
+1. `engineering-thesis-writing-zh` 起草中文正文。
+2. `thesis-polish` 修改中文学位论文语言。
+3. `chinese-academic-writing-cn` 检查逻辑与证据。
+4. `academic-paper-writing-zh` 校对术语与学术规范。
+
+总控 Skill：`.agents/skills/chinese-masters-thesis-pipeline/SKILL.md`。
+
+## 一键安装（Codex）
 
 ```bash
 git clone --recurse-submodules https://github.com/amber822705-cmd/Zcunchu.git
 cd Zcunchu
-python3 thesis-skills/package_skills.py
+python3 thesis-skills/install_skills.py --scope repo
 ```
 
-若已经克隆过本仓库，请先执行：
+如果已经克隆过仓库，先运行 `git submodule update --init --recursive`。
+
+`--scope repo` 把四个 Skill 放在当前项目 `.agents/skills/`；总控 Skill 已在此目录。
+`--scope user` 安装到当前操作系统用户的 `~/.agents/skills/`，供支持该目录的 Codex 会话使用。
+若目标目录已经存在，默认跳过，不覆盖；确需覆盖时添加 `--force`。
+
+重启 Codex 后调用：
+
+```text
+$chinese-masters-thesis-pipeline
+请按照中国自然科学类硕士学位论文规范，为我的红树林生态系统多功能性研究撰写绪论，并依次完成语言、逻辑与术语审校。
+```
+
+**重要：**当前仓库提供的是正式的 Codex Skill 文件及安装脚本；GitHub 提交本身不会远程安装到你的个人电脑，也不会自动安装到 ChatGPT Plus。
+
+## 四项源码
+
+| 名称 | 原仓库 | 上游相对目录 |
+|---|---|---|
+| engineering-thesis-writing-zh | [LiuZeyu1119/chinese-thesis-writing-skills](https://github.com/LiuZeyu1119/chinese-thesis-writing-skills) | `skills/engineering-thesis-writing-zh` |
+| thesis-polish | [lmcggg/graduate-thesis-polish-and-write-skill](https://github.com/lmcggg/graduate-thesis-polish-and-write-skill) | `thesis-polish` |
+| chinese-academic-writing-cn | [Findddx/codex-cn-paper-skills](https://github.com/Findddx/codex-cn-paper-skills) | `chinese-academic-writing-cn` |
+| academic-paper-writing-zh | [Eso50131/Academic_Paper_Skills_Kit_ZH_v1.0.1](https://github.com/Eso50131/Academic_Paper_Skills_Kit_ZH_v1.0.1) | `skills/academic-paper-writing-zh` |
+
+## 打包
 
 ```bash
-git submodule update --init --recursive
 python3 thesis-skills/package_skills.py
 ```
 
-生成文件位于 `thesis-skills/dist/`：
+生成的四个独立 ZIP 和一个合集 ZIP 位于 `thesis-skills/dist/`，可用于支持导入的环境。打包不会执行上游脚本。
 
-- `engineering-thesis-writing-zh.zip`
-- `thesis-polish.zip`
-- `chinese-academic-writing-cn.zip`
-- `academic-paper-writing-zh.zip`
-- `chinese-masters-thesis-skills-bundle.zip`（四项合集）
-- `SHA256SUMS.txt`
+## 许可证
 
-所有 ZIP 只包含已选的 Skill 本体及其配套参考文件；打包不会执行上游脚本。源仓库版本由子模块 Git SHA 固定，可复现。
+前两项上游声明 MIT；后两项目前未查到明确根目录许可证，本仓库仅固定来源，不代表获得了进一步再分发或商业使用授权。用户应自行核实原作者条款。
 
-## 许可证及使用注意
-
-- `LiuZeyu1119/chinese-thesis-writing-skills` 与 `lmcggg/graduate-thesis-polish-and-write-skill`：上游声明 MIT，打包时保留许可证及适用的 NOTICE 文件。
-- `Findddx/codex-cn-paper-skills` 与 `Eso50131/Academic_Paper_Skills_Kit_ZH_v1.0.1`：目前未查到明确的根目录许可证。本仓库仅用子模块指向原作者源代码，不表示这些文件可自由再分发或商业使用。个人使用前应核对作者发布的条款。
-
-此处只是源码备份入口和打包机制，不意味着 Skill 已自动安装到 ChatGPT。不同客户端/Agent 对 Skill 的导入方式可能不同。
+学校/学院正式论文规范优先于通用 Skill 建议。Skill 不替代文献、统计结果与学术诚信核验。
