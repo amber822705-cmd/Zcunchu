@@ -31,3 +31,5 @@ description: 中文硕士开题报告、自然科学科研项目及基金申请�
 - thesis-polish: https://github.com/lmcggg/graduate-thesis-polish-and-write-skill/tree/dc35ec5561a525742ee9b6ca2a475ad6980492d0/thesis-polish
 
 优先读取相应 SKILL.md 和必要参考文件；不执行未知上游脚本。无法读取时说明缺失，不声称已原生安装或完成独立专家审查。
+## 文献引用流程衔接（新增）
+读取 `.agents/skills/chinese-thesis-citation-pipeline/SKILL.md` 及 references；原七阶段不变。研究内容、立项依据、研究进展、技术路线执行引用 1–5 并维护证据账本，润色保留引用键，评审核查证据与创新措辞、确认指南后完成 6–8。区别拟开展和已完成；优先 Zotero 动态引用，不能连接则保留精确占位及待验收清单。

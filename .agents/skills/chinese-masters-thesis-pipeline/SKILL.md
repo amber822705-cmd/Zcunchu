@@ -88,3 +88,6 @@ $chinese-masters-thesis-pipeline
 ## 适配原则
 
 本 Skill 是四项上游 Skill 的**调度与质量控制流程**，并非它们的源码副本。引用与著作权归原作者所有；完整源码通过本仓库 Git 子模块按固定版本读取。
+
+## 文献引用流程衔接（新增）
+涉及外部证据、配文献或插入引用时，读取 `.agents/skills/chinese-thesis-citation-pipeline/SKILL.md` 及其 references。保留原四阶段顺序：起草中完成引用 1–5，润色保留 claim_id/cite_id，逻辑阶段复查证据，术语规范阶段落实 6；定稿后执行 7–8。实质改写回到证据核验。优先真实 Zotero/Word 插件，不得虚构动态字段或改写原文域。原四阶段规则不变。

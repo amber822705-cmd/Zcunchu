@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "checked": "2026-12-23",
+  "skills": [
+    {
+      "name": "direct-citation-assistant",
+      "repo": "xiaolinzi000/direct-citation-assistant",
+      "commit": "dd8d6c16a68a8553718b993fa1986c5afcfb9918",
+      "skill_path": "SKILL.md",
+      "skill_blob": "08c6e11acd89ac2cfe2dc95a2868bffa13639eb2",
+      "license": "NOASSERTION",
+      "license_note": "README explicitly requests author permission for use/redistribution; no LICENSE found",
+      "mode": "reference-only",
+      "submodule": null,
+      "dependencies": "Python 3.8+; lxml; demo python-docx; optional pypdf/pypinyin; Crossref/PubMed/OpenAlex; Word",
+      "mechanism": "Hyperlink + bookmark; script rerun renumbers; not Zotero"
+    },
+    {
+      "name": "zotero-cite",
+      "repo": "xuan-wei/zotero-cite-skill",
+      "commit": "07b2a4016cc359b898d1558b5af739ab6c22e035",
+      "skill_path": "SKILL.md",
+      "skill_blob": "f9659c0e9500bcc446e0e3308efa96bb86c9bbc1",
+      "license": "NOASSERTION",
+      "license_note": "No LICENSE or license statement located; reference only",
+      "mode": "reference-only",
+      "submodule": null,
+      "dependencies": "Python + python-docx; Zotero Desktop local API :23119, Zotero MCP (ZOTERO_LOCAL, ZOTERO_API_KEY, ZOTERO_LIBRARY_ID); Word plugin",
+      "mechanism": "ADDIN ZOTERO_ITEM / ZOTERO_BIBL; source appends new paragraphs, APA preview, personal user URI only; no actual refresh test"
+    },
+    {
+      "name": "zotero-citation",
+      "repo": "ZLHad/agent-skills",
+      "commit": "d1af98cecf6ed14a69e402e0ede6fa93681206bb",
+      "skill_path": "claude-code-skills/zotero-citation/SKILL.md",
+      "skill_blob": "de5f76bf7c219247919e2bcc2ca1c2a3d61b06e9",
+      "license": "MIT",
+      "license_note": "MIT root LICENSE",
+      "mode": "submodule",
+      "submodule": "citation-skills/upstream/agent-skills",
+      "dependencies": "Zotero Desktop local API enabled, curl/Python; pdftotext optional; Claude-style tools",
+      "mechanism": "Zotero library metadata/abstract matching; Reference text or BibTeX; no live Word fields"
+    },
+    {
+      "name": "citation-management",
+      "repo": "muye1112/skill",
+      "commit": "fa7df033b3d51e2f8774f51a83e91b5aeecd4e55",
+      "skill_path": "skills/citation-management/SKILL.md",
+      "skill_blob": "c7c34947426eededca6e69f7045e9159a6d53f40",
+      "license": "MIT",
+      "license_note": "MIT root LICENSE + SKILL.md",
+      "mode": "submodule",
+      "submodule": "citation-skills/upstream/skill",
+      "dependencies": "Python 3.9+, requests; optional scholarly; network OpenAlex/Crossref/PubMed/arXiv/DataCite; optional NCBI_EMAIL/API_KEY",
+      "mechanism": "Metadata retrieval, DOI→BibTeX, validation; no Word insertion"
+    },
+    {
+      "name": "chinese-reference-formatter-skill",
+      "repo": "Zechang-Xiong/chinese-reference-formatter-skill",
+      "commit": "85ff8fb75334bd16fb2280e18c709764eaf5abfd",
+      "skill_path": "SKILL.md",
+      "skill_blob": "e5c4921dae04a91d09a180a7299b24bd86f17e77",
+      "license": "MIT",
+      "license_note": "MIT root LICENSE",
+      "mode": "submodule",
+      "submodule": "citation-skills/upstream/chinese-reference-formatter-skill",
+      "dependencies": "Python 3.9+ stdlib; agent web/files; dev pytest, PyYAML, pybtex",
+      "mechanism": "Common GB/T 7714 templates, BibTeX; not complete 2015/2025 conformance or live fields"
+    },
+    {
+      "name": "bibtex-literature-review",
+      "repo": "stephenlzc/bibtex-literature-review",
+      "commit": "cdc80ba36dc46ab8ebf76f2c1d83fb989a318376",
+      "skill_path": "SKILL.md",
+      "skill_blob": "d2dfdd177d140b6585fd515044af9aec5abc1f1f",
+      "license": "MIT",
+      "license_note": "MIT root LICENSE",
+      "mode": "submodule",
+      "submodule": "citation-skills/upstream/bibtex-literature-review",
+      "dependencies": "Python; python-docx, lxml; Word for actual REF/page checks",
+      "mechanism": "Word REF + bookmarks, automatic bibliography paragraph numbering; not Zotero"
+    },
+    {
+      "name": "scipilot-cite-skill",
+      "repo": "Haojae/scipilot-cite-skill",
+      "commit": "413bb87da59c8528851134f03016d137a4bf7c78",
+      "skill_path": "SKILL.md",
+      "skill_blob": "526dee566dd736346bdc9dfa4d71849f5395e697",
+      "license": "MIT",
+      "license_note": "MIT root LICENSE",
+      "mode": "submodule",
+      "submodule": "citation-skills/upstream/scipilot-cite-skill",
+      "dependencies": "Python 3.9+ recommended; requests>=2.31.0, python-docx>=1.1.0, python-Levenshtein>=0.23.0; Semantic Scholar/OpenAlex/Crossref",
+      "mechanism": "Word plain [N], LaTeX cite; metadata audit != claim evidence"
+    }
+  ]
+}

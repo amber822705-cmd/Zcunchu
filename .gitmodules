@@ -23,3 +23,23 @@
 [submodule "proposal-skills/upstream/nsfc-grant-assistant-skill"]
 	path = proposal-skills/upstream/nsfc-grant-assistant-skill
 	url = https://github.com/caolonghao/nsfc-grant-assistant-skill.git
+
+[submodule "citation-skills/upstream/agent-skills"]
+	path = citation-skills/upstream/agent-skills
+	url = https://github.com/ZLHad/agent-skills.git
+
+[submodule "citation-skills/upstream/skill"]
+	path = citation-skills/upstream/skill
+	url = https://github.com/muye1112/skill.git
+
+[submodule "citation-skills/upstream/chinese-reference-formatter-skill"]
+	path = citation-skills/upstream/chinese-reference-formatter-skill
+	url = https://github.com/Zechang-Xiong/chinese-reference-formatter-skill.git
+
+[submodule "citation-skills/upstream/bibtex-literature-review"]
+	path = citation-skills/upstream/bibtex-literature-review
+	url = https://github.com/stephenlzc/bibtex-literature-review.git
+
+[submodule "citation-skills/upstream/scipilot-cite-skill"]
+	path = citation-skills/upstream/scipilot-cite-skill
+	url = https://github.com/Haojae/scipilot-cite-skill.git

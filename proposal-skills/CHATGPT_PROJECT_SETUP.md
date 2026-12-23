@@ -30,3 +30,5 @@
 - thesis-polish: https://github.com/lmcggg/graduate-thesis-polish-and-write-skill/tree/dc35ec5561a525742ee9b6ca2a475ad6980492d0/thesis-polish
 
 优先读取相应 SKILL.md 和必要参考文件；不执行未知上游脚本。无法读取时说明缺失，不声称已原生安装或完成独立专家审查。
+## 文献引用项目指令（新增）
+将 [citation-skills/CHATGPT_PROJECT_SETUP.md](../citation-skills/CHATGPT_PROJECT_SETUP.md) 的追加指令加入原项目设置，保留七阶段写作流程。立项依据、研究进展和技术路线使用八阶段引用总控；终稿统一插入、验收，优先 Zotero 动态引用。
